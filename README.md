@@ -10,14 +10,6 @@ Astro Refine 是 Windows x64 天文图像处理软件，提供 FITS/XISF/TIFF �
 
 若已另行取得兼容权重，将对应文件放入 `dist/AstroRestoreModels/_internal/models/`。桌面、PixInsight 和 Siril 共用此目录。
 
-| 功能 | 文件名 |
-| --- | --- |
-| Detail Restoration | `detail-restoration.onnx` |
-| Noise Reduction | `noise-reduction.onnx` |
-| Star Separation | `star-separation.onnx` |
-
-权重必须采用引擎所支持的图结构和输入输出格式。更改任意 ONNX 文件的文件名无法使其兼容。
-
 ## PixInsight 1.9.5 Windows x64
 
 1. 从完整安装包根目录运行以下命令。若 PixInsight 装在其他位置，传入 `-PixInsightRoot 'D:/Apps/PixInsight'`。
