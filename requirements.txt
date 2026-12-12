@@ -1,0 +1,7 @@
+astropy==6.1.7
+numpy==2.2.6
+scipy==1.15.3
+tifffile==2025.5.10
+lz4==4.4.5
+zstandard==0.25.0
+pyinstaller==6.22.3

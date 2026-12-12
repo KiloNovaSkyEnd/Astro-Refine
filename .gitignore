@@ -1,0 +1,10 @@
+/.venv/
+/.build/
+/dist/
+/models/
+**/bin/
+**/obj/
+**/__pycache__/
+*.onnx
+*.xssk
+*.xsgn
